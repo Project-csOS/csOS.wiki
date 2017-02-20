@@ -4,7 +4,7 @@ The csOS Filesystem is the CosmosVFS Filesystem (Which would explain the numeric
 
 1. **DO NOT TRY TO EDIT THE FILES BY TYPING IN THE FILE'S NAME IN CSPAD**. Doing so will overwrite the file with the new text you inputed. We are currently working on a solution to that.
 
-2. **BE CAUTIOUS WHEN SAVING A FILE**. A file with an extension length of more than four will result in the operating system crashing. Such examples include HTML files (*.html), CACHE file (*.cache). I am not sure if this is a thing and if it is not, please let me know.
+2. **BE CAUTIOUS WHEN SAVING A FILE**. A file with an extension length of more than four will result in the operating system crashing. Such examples include HTML files (.html), CACHE file (.cache). I am not sure if this is a thing and if it is not, please let me know.
 
 3. **DO NOT; PLEASE, DO NOT OVERWRITE SYSTEM FILES**. This one is self-explanatory.
 
