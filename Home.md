@@ -2,7 +2,7 @@
 
 ### If you have any problems, this is the place to be.
 
-Source Code
+[Source Code](https://github.com/Project-csOS/csOS/blob/master/Kernel.cs)
 ***
 
 Wiki pages:
