@@ -7,7 +7,7 @@
 
 Wiki pages:
 
-1. Fist time using csOS
+1. 
 
 2. Commands
 
