@@ -5,6 +5,7 @@
 * SHUTDOWN: Shuts down client
 * CLEAR: Clears the console
 * ECHO: Echoes a line of text into the console
+* COLOR: Changes the console color based on the user prefrences
 * SYSINFO: Gives the system infomation
 * DIR: Lists the volume directories
 * CSPAD: csOS Text Editor. Can write to files
